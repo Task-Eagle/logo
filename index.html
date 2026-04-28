@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <title>The Mini-Bio</title>
+<style>
+    body {
+        font-family: Arial, sans-serif; /* Makes the font look cleaner */
+        line-height: 1.6;               /* Adds space between lines */
+        color: #333;                    /* Dark grey text */
+    }
+
+    h1 {
+        color: #2e67b2; /* Changes your name to a nice blue */
+        font-size: 40px; /* Makes it extra large */
+    }
+
+        h2 {
+        color: #755;
+        font-size: 30px;
+    }
+
+    footer {
+        border-top: 1px solid #ccc;    /* Adds a thin line above the footer */
+        margin-top: 20px;               /* Pushes the footer down */
+        font-size: 0.8em;               /* Makes the footer text smaller */
+        color: grey;
+    }
+    .my-button {
+    background-color: #2e67b2; /* Same blue as your name */
+    color: white;              /* White text */
+    padding: 10px 20px;        /* Space inside the button */
+    text-decoration: none;     /* Removes the underline */
+    border-radius: 5px;        /* Rounds the corners */
+    display: inline-block;      /* Allows padding to work correctly */
+}
+
+/* Bonus: Change color when you hover over it! */
+.my-button:hover {
+    background-color: #1a4a8a;
+}
+
+.container {
+    max-width: 800px;
+    border-radius: 10px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #b7d6f4;
+}
+
+.profile-pic {
+    border-radius: 50%; /* This makes a square image a perfect circle */
+    border: 3px solid white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Adds a subtle shadow */
+    display: block;
+    margin: 10px 0;
+}
+
+
+</style>
+
+<style>/* Additional Custom Styles */
+.gradient-text {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+}
+
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.6s ease-out;
+}</style></head>
+<body>
+  <div class="container">
+    <h1>San Patricio</h1>
+<section>
+    <h2>About Me</h2><img src="private-user-images.githubusercontent.com/277929467/584549963-40cc3aaa-ec02-43de-b823-71fcc50b2048.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzczNDI1ODEsIm5iZiI6MTc3NzM0MjI4MSwicGF0aCI6Ii8yNzc5Mjk0NjcvNTg0NTQ5OTYzLTQwY2MzYWFhLWVjMDItNDNkZS1iODIzLTcxZmNjNTBiMjA0OC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNDI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDQyOFQwMjExMjFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00ZTEyMWY2NGIwMTY1ZDAxZTJkZDVhOTBjNGFmYWNjMjE3ZDlhZTU0N2YwOTRjODY4NTUxYWM2YTI3OGMyOWE3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ._0Qdl48Nqwhk2HBAr2U0wXs0ToOT8dia6tRxxqDTmVo" alt="Profile Picture" class="profile-pic">
+    <p>This is a challenge from Google AI to build a Mini-Bio. I am learning HTML website building. My email is sanpatricio313@gmail.com.</p>
+    <p>Some of my hobbies are:</p>
+    <ul>
+            <li><strong>Music</strong></li>
+            <li>Creative <strong>writing</strong></li>
+            <li><em>HTML Writing!</em></li>
+        </ul>
+
+</section>
+
+<section>
+    <h2>My Favorite Website</h2>
+    <p>This is my favorite website, click on <a href="https://youtube.com" class="my-button">YouTube</a> to go to https://youtube.com!</p>
+</section>
+
+    <footer>
+        <p>I used headings above, but I finally added a <em>footer!</em></p>
+    </footer>
+  </div>
+  <script>// Enhanced JavaScript with modern features
+console.log('🚀 Beautiful website loaded successfully!');
+
+// Smooth scrolling for anchor links
+document.addEventListener('DOMContentLoaded', function() {
+    // Add smooth scroll behavior
+    const links = document.querySelectorAll('a[href^="#"]');
+    links.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ 
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+    
+    // Add intersection observer for animations
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, observerOptions);
+    
+    // Observe all feature cards and stats
+    const animatedElements = document.querySelectorAll('.feature-card, .stat-item');
+    animatedElements.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+    });
+});
+
+// Add CSS for sparkle animation
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes sparkle {
+        0% { transform: scale(0) rotate(0deg); opacity: 1; }
+        50% { transform: scale(1.5) rotate(180deg); opacity: 0.8; }
+        100% { transform: scale(0) rotate(360deg); opacity: 0; }
+    }
+`;
+document.head.appendChild(style);</script></body>
+</html>
